@@ -1,1 +1,3 @@
-# kanimoegame.github.io-fugou
+# 富豪物語 ～ボロ牧場から豪邸へ～
+
+もえちゃん専用の育成アプリ（iPhoneのWebアプリ）。記録データはiPhoneの中にだけ保存され、ここには含まれません。

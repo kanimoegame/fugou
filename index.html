@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="富豪物語">
+<meta name="theme-color" content="#fbf4e6">
+<title>富豪物語 ～ボロ牧場から豪邸へ～</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="img/icon180.png">
+<link rel="icon" href="img/icon180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div id="screen"></div>
+  <nav id="tabbar">
+    <button data-tab="home" class="tab"><span class="ti">🏠</span><span>ホーム</span></button>
+    <button data-tab="ranch" class="tab"><img class="tic" src="img/tab_ranch.png" alt=""><span>牧場</span></button>
+    <button data-tab="record" class="tab rec"><span class="plus">＋</span><span>記録</span></button>
+    <button data-tab="forest" class="tab"><span class="ti">🌳</span><span>森</span></button>
+    <button data-tab="menu" class="tab"><span class="ti">📖</span><span>メニュー</span></button>
+  </nav>
+  <div id="overlay"></div>
+  <div id="toast"></div>
+  <div id="safeprobe"></div>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
