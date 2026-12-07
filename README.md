@@ -1,0 +1,1 @@
+# kanimoegame.github.io-fugou
